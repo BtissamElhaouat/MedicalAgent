@@ -1,0 +1,29 @@
+# ============================================================
+# Requirements — Backend LangGraph + FastAPI
+# Système Multi-Agents Médical Académique v1.0
+# ============================================================
+
+# ── LangChain & LangGraph ──────────────────────────────────
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.1.0
+langgraph>=0.2.0
+langgraph-checkpoint-sqlite>=2.0.0
+
+# ── MCP Integration ────────────────────────────────────────
+langchain-mcp-adapters>=0.1.0
+
+# ── FastAPI & Serveur ──────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# ── Base de données ────────────────────────────────────────
+aiosqlite>=0.20.0
+
+# ── Validation & Config ────────────────────────────────────
+pydantic>=2.8.0
+python-dotenv>=1.0.0
+
+# ── HTTP Client ────────────────────────────────────────────
+httpx>=0.27.0

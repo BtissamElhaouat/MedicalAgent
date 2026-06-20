@@ -1,0 +1,36 @@
+# Virtual Environments
+venv/
+.venv/
+Env/
+env/
+backend/venv/
+frontend/venv/
+mcp_server/venv/
+
+# Python Cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Configuration / Secrets
+.env
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+backend/medical_consultations.db
+backend/medical_consultations.db-shm
+backend/medical_consultations.db-wal
+
+# Streamlit config (if contains credentials)
+.streamlit/
+**/credentials.toml
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

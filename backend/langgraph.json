@@ -1,0 +1,18 @@
+{
+  "dependencies": [
+    "langgraph>=0.2.0",
+    "langchain-ollama>=0.1.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "aiosqlite>=0.20.0",
+    "python-dotenv>=1.0.0"
+  ],
+  "graphs": {
+    "medical_workflow": "./app/graph.py:build_graph_builder"
+  },
+  "env": ".env",
+  "http": {
+    "app": "./app/api.py:app"
+  }
+}
